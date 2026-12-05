@@ -1,0 +1,43 @@
+# Private email datasets and extracted data
+Email_Training_Data/
+data/private/
+*.jsonl
+*.parquet
+
+# CSV files containing personal email records
+# Remove this rule only if you intentionally add safe,
+# non-sensitive CSV files to the repository.
+*.csv
+
+# Private notebooks
+*_private.ipynb
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model checkpoints and large artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Private data preparation and EDA notebook
+preprocessing_&_eda.ipynb
