@@ -16,12 +16,18 @@ data/private/
 .ipynb_checkpoints/
 
 # Credentials and environment variables
-.env
-.env.*
-*.pem
-*.key
-credentials.json
-token.json
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
 
 # Python cache
 __pycache__/
@@ -41,3 +47,6 @@ __pycache__/
 
 # Private data preparation and EDA notebook
 preprocessing_&_eda.ipynb
+
+# Virtual environments
+.venv/
