@@ -15,7 +15,6 @@ data/private/
 # Notebook checkpoints
 .ipynb_checkpoints/
 
-# Credentials and environment variables
 # Python tooling
 .pytest_cache/
 .mypy_cache/
@@ -48,5 +47,7 @@ __pycache__/
 # Private data preparation and EDA notebook
 preprocessing_&_eda.ipynb
 
-# Virtual environments
-.venv/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
