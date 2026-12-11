@@ -51,3 +51,7 @@ preprocessing_&_eda.ipynb
 .env
 .env.*
 !.env.example
+
+# Google OAuth credentials
+secrets/
+token.json
